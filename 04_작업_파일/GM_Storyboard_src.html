@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>GENESIS MAGMA — AWAKEN THE SILENCE | 광고 스토리보드</title>
+<style>
+@page { size: A4; margin: 14mm 13mm; }
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; }
+body {
+  font-family: "Pretendard", "Malgun Gothic", "맑은 고딕", sans-serif;
+  font-size: 9.4pt; line-height: 1.62; color:#16181d;
+  word-break: keep-all; overflow-wrap: break-word;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+:root { --mg:#EE4B1E; --mg2:#F4581F; --ink:#16181d; --mute:#6b7280; --line:#d9dde3; }
+
+.page { page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+
+/* COVER */
+.cover { background:#0a0a0c; color:#fff; height:269mm; padding:24mm 20mm; position:relative; overflow:hidden; }
+.cover .glow { position:absolute; left:50%; bottom:-46mm; transform:translateX(-50%); width:240mm; height:130mm;
+  background: radial-gradient(ellipse at center, rgba(238,75,30,.58) 0%, rgba(238,75,30,.16) 38%, rgba(0,0,0,0) 70%); }
+.cover .blades { position:absolute; left:50%; bottom:72mm; transform:translateX(-50%); width:152mm; }
+.cover .blade { height:1.1mm; margin:3.6mm 0; background:linear-gradient(90deg, rgba(255,255,255,0) 0%, #fff 12%, #ffd9c6 50%, #fff 88%, rgba(255,255,255,0) 100%); border-radius:2px; }
+.cover .blade.b2 { width:86%; margin-left:7%; opacity:.85; }
+.cover-kicker { font-size:8pt; letter-spacing:.42em; color:#9aa0a8; text-transform:uppercase; }
+.cover h1 { font-size:36pt; letter-spacing:.30em; margin:10mm 0 0 0; font-weight:300; line-height:1.15; }
+.cover h1 b { font-weight:700; color:var(--mg2); }
+.cover .tag { margin-top:7mm; font-size:13pt; letter-spacing:.22em; color:#e7e9ec; font-weight:300; }
+.cover .tag-ko { margin-top:2mm; font-size:10.5pt; letter-spacing:.10em; color:#8f959d; }
+.cover .rule { width:26mm; height:2px; background:var(--mg2); margin:10mm 0; }
+.cover .meta { position:absolute; left:20mm; bottom:20mm; font-size:8.6pt; color:#9aa0a8; line-height:2; z-index:3; }
+.cover .meta b { color:#fff; font-weight:600; }
+
+/* GENERIC */
+h2 { font-size:14pt; margin:0 0 1.6mm 0; font-weight:700; letter-spacing:-.01em; }
+h2 .num { color:var(--mg); font-weight:800; margin-right:2.5mm; }
+h3 { font-size:10.2pt; margin:5mm 0 2mm 0; font-weight:700; color:#111; }
+h3::before { content:""; display:inline-block; width:2.6mm; height:2.6mm; background:var(--mg); margin-right:2mm; border-radius:1px; vertical-align:-1px; }
+.hr { height:1.6px; background:var(--ink); margin:0 0 4.5mm 0; }
+p { margin:0 0 2.6mm 0; text-wrap:pretty; }
+.small { font-size:8.5pt; color:var(--mute); }
+
+table { width:100%; border-collapse:collapse; font-size:8.7pt; margin-bottom:3.5mm; }
+th, td { border:1px solid var(--line); padding:1.9mm 2.4mm; vertical-align:top; text-align:left; line-height:1.58; }
+th { background:#eef0f3; font-weight:700; font-size:8.2pt; line-height:1.4; }
+td.k { background:#fafbfc; font-weight:700; width:27mm; }
+tr.hl td { background:#fff4ef; }
+
+pre { font-family: Consolas, "D2Coding", "Malgun Gothic", monospace; font-size:7.2pt; line-height:1.44;
+  background:#0f1114; color:#dfe3e8; padding:3mm 3.2mm; border-radius:1.5mm; white-space:pre-wrap;
+  word-break:normal; overflow-wrap:break-word; margin:0 0 3mm 0; }
+code { font-family: Consolas, "Malgun Gothic", monospace; background:#eef0f3; padding:.3mm 1mm; border-radius:.8mm; font-size:8.4pt; }
+
+/* SCENE */
+.scene-hd { display:flex; align-items:flex-end; gap:3mm; border-bottom:1.6px solid var(--ink); padding-bottom:1.6mm; margin-bottom:3.4mm; }
+.scene-no { font-size:22pt; font-weight:800; color:var(--mg); line-height:1; letter-spacing:-.02em; }
+.scene-ti { font-size:13pt; font-weight:700; line-height:1.1; }
+.scene-ti span { display:block; font-size:8pt; font-weight:500; color:var(--mute); letter-spacing:.14em; margin-top:1mm; }
+.scene-tm { margin-left:auto; text-align:right; font-size:8.4pt; color:var(--mute); line-height:1.5; }
+.scene-tm b { color:var(--ink); font-size:11pt; }
+
+.srow { display:flex; gap:4mm; margin-bottom:3.5mm; }
+.sfig { width:100mm; flex:none; margin:0; }
+.sfig img { width:100mm; display:block; border:1px solid #23262b; border-radius:1mm; }
+.sfig figcaption { font-size:7.4pt; color:var(--mute); margin-top:1.4mm; line-height:1.45; }
+.sinfo { flex:1; min-width:0; }
+.sinfo table { margin:0; font-size:8.1pt; }
+.sinfo td { padding:1.5mm 2mm; line-height:1.5; }
+.sinfo td.k { width:21mm; }
+</style>
+</head>
+<body>
+
+<!-- ===================== COVER ===================== -->
+<div class="page cover">
+  <div class="glow"></div>
+  <div class="blades"><div class="blade"></div><div class="blade b2"></div></div>
+  <div class="cover-kicker">Genesis High-Performance Sub-brand</div>
+  <h1>GENESIS<br><b>MAGMA</b></h1>
+  <div class="rule"></div>
+  <div class="tag">AWAKEN THE SILENCE</div>
+  <div class="tag-ko">고요를 깨우다</div>
+  <div class="meta">
+    <b>AI 기반 브랜드 광고 — 스토리보드 및 기획 문서</b><br>
+    B1-2 GenAI 기초 2 : 멀티모달 콘텐츠 제작<br>
+    최종 영상 : 9.8초 / 1920×1080 / H.264 · AAC<br>
+    2026-08-04
+  </div>
+</div>
+
+<!-- ===================== 01 브랜드 ===================== -->
+<div class="page">
+  <h2><span class="num">01</span>브랜드 아이덴티티 &amp; 캠페인</h2>
+  <div class="hr"></div>
+
+  <table>
+    <tr><td class="k">브랜드</td><td><b>GENESIS MAGMA</b> — 제네시스의 고성능 서브 브랜드</td></tr>
+    <tr><td class="k">타겟</td><td>30~45세, 프리미엄 퍼포먼스카 실구매 검토층. 포르쉐 911 · AMG GT · BMW M 오너 중 <b>브랜드 스위처</b> — “성능은 원하지만 과시적인 디자인은 원하지 않는” 층</td></tr>
+    <tr><td class="k">톤앤매너</td><td>다크 럭셔리 시네마틱 · 절제된 여백 · 열(熱)의 미학<br>
+      순흑 배경 위 마그마 오렌지 단색, 중간톤 배제 / 컷 수 최소화 / 대사 최소 / 침묵 → 임팩트 → 침묵</td></tr>
+    <tr class="hl"><td class="k">USP</td><td><b>“가장 조용한 럭셔리 브랜드가 가진, 가장 뜨거운 심장.”</b><br>
+      제네시스의 ‘여백의 미’와 ‘역동적 우아함’을 훼손하지 않은 채 서킷에서 검증된 성능을 담는다.
+      경쟁 브랜드가 <b>공격성</b>으로 성능을 말할 때, Magma는 <b>고요함과의 낙차</b>로 성능을 말한다.</td></tr>
+    <tr><td class="k">광고 목적</td><td><b>인지(Awareness)</b> — ‘Magma = 제네시스의 고성능 라인’이라는 브랜드 등식을 10초 안에 각인시킨다</td></tr>
+    <tr class="hl"><td class="k">핵심 메시지</td><td style="font-size:11pt; font-weight:700; line-height:1.5">“가장 고요한 어둠 속에서,<br>가장 뜨거운 것이 깨어난다.”</td></tr>
+    <tr><td class="k">슬로건</td><td><b>AWAKEN THE SILENCE</b> · 고요를 깨우다</td></tr>
+  </table>
+
+  <h3>서사 구조 (기승전결)</h3>
+  <table>
+    <tr><th style="width:13mm">단계</th><th style="width:11mm">씬</th><th style="width:24mm">구간</th><th>서사 기능</th></tr>
+    <tr><td><b>起</b></td><td>S1</td><td>0.0 – 2.0s</td><td><b>문제 제시</b> — 완전한 어둠. 아무 일도 일어나지 않는 정적</td></tr>
+    <tr><td><b>承</b></td><td>S2</td><td>2.0 – 3.6s</td><td>어둠 속에서 형태가 드러나기 시작. 긴장의 축적</td></tr>
+    <tr class="hl"><td><b>轉</b></td><td>S3</td><td>3.6 – 5.3s</td><td><b>전환점</b> — 하드 컷으로 대낮의 서킷. 정적이 폭발로 뒤집힌다</td></tr>
+    <tr><td><b>結①</b></td><td>S4</td><td>5.3 – 6.8s</td><td>완전한 통제 상태의 코너링. 터널로 진입하며 다시 어둠에 삼켜진다</td></tr>
+    <tr><td><b>結②</b></td><td>S5</td><td>6.8 – 9.8s</td><td><b>해결/제안</b> — 첫 씬과 동일 구도로 회귀. 브랜드 각인</td></tr>
+  </table>
+  <p class="small">첫 씬과 마지막 씬은 <b>동일한 암전 정면 구도</b>로 수미상관을 이룬다.
+  브랜드 인지 장치(브랜드명 · 슬로건 · 내레이션)는 마지막 <b>3.0초 구간</b>에 배치했다.</p>
+</div>
+
+<!-- ===================== 02 도구 ===================== -->
+<div class="page">
+  <h2><span class="num">02</span>사용 도구</h2>
+  <div class="hr"></div>
+  <p>실제 제작에 사용한 도구만 기재한다. 전 공정을 무료 티어로 완주했다.</p>
+
+  <table>
+    <tr><th style="width:26mm">역할</th><th style="width:44mm">도구</th><th>사용 목적 · 선정 이유</th></tr>
+    <tr><td><b>텍스트 · 기획</b></td><td><b>Claude Opus 5</b><br><span class="small">Anthropic</span></td>
+      <td>브랜드 아이덴티티 정의, 기승전결 서사 설계, 국·영문 카피 작성, 그리고 <b>전 씬 이미지·영상 프롬프트 원문 작성</b>.
+        이미지 모델용 영문 프롬프트는 “무엇을 넣을지”보다 <b>“무엇을 금지할지”를 정확한 어휘로 쓰는 일</b>이 성패를 가르는데,
+        긴 제약 목록을 모순 없이 유지하면서 씬마다 변주하는 작업에 적합했다.</td></tr>
+    <tr><td><b>이미지 생성</b></td><td><b>Google Gemini</b><br>Nano Banana Pro<br><span class="small">(Gemini 3 Pro Image)</span></td>
+      <td>씬별 키비주얼 5장 생성. <b>참조 이미지를 여러 장 동시에 입력</b>할 수 있어,
+        레퍼런스 사진과 동일한 차량을 5개 씬 전체에 유지하는 데 결정적이었다. 부분 수정도 대화형으로 가능해 재생성 횟수를 줄였다.</td></tr>
+    <tr><td><b>비디오 변환</b></td><td><b>Google Veo 3.1</b></td>
+      <td>확정된 키비주얼을 <b>시작 프레임으로 고정</b>하는 Image-to-Video 변환.
+        텍스트→영상이 아니라 이미지→영상을 택한 이유는, 시작 프레임을 못 박으면 차량 형태가 재설계될 여지가 사라지기 때문이다.</td></tr>
+    <tr><td><b>배경음악</b></td><td><b>Google Flow Music</b><br><span class="small">(Lyria 3 Pro)</span></td>
+      <td>“암전 → 임팩트 → 정적” 구조를 텍스트로 지시해 인스트루멘털 트랙 생성.
+        10초 광고는 음악이 컷 편집의 기준선이 되므로 <b>임팩트 지점 통제력</b>을 최우선 기준으로 삼았다.</td></tr>
+    <tr><td><b>내레이션</b></td><td><b>ElevenLabs</b><br>Multilingual v2</td>
+      <td>클로징 구간의 영문 보이스오버 2컷. 호흡·속도 파라미터가 노출되어 있어 절제된 저음 톤을 수치로 고정·재현할 수 있다.</td></tr>
+    <tr><td><b>통합 편집</b></td><td><b>CapCut Video Editor</b></td>
+      <td>컷 편집, 자막 합성, 오디오 레벨 조정, 최종 H.264 / AAC 인코딩.
+        새로운 비주얼이나 오디오를 만들지 않고 <b>AI 생성물의 조립에만</b> 사용했다.</td></tr>
+  </table>
+
+  <p class="small" style="margin-top:-1.5mm"><b>대체 도구</b> (대기열 · 플랜 제한 대비) &nbsp;—&nbsp;
+    <b>이미지</b> FLUX.1 [schnell] · Leonardo.ai &nbsp;|&nbsp;
+    <b>비디오</b> Runway Gen-4 · LTX-Video &nbsp;|&nbsp;
+    <b>오디오</b> Udio · Stable Audio Open</p>
+
+  <h3>차량 동일성 유지를 위해 고정한 것</h3>
+  <p>씬마다 차가 다른 차가 되는 것을 막기 위해, 프롬프트를 <b>씬마다 바뀌는 부분</b>과 <b>전 씬 공통 부분</b>으로 나누고
+  공통 부분(블록 A · C · D, 03장)을 <b>5개 씬 모두에 원문 그대로 재삽입</b>했다. 여기에 레퍼런스 사진 3장을 전 씬에 함께 입력했다.</p>
+  <table>
+    <tr><td class="k">참조 이미지</td><td>정면 3/4 주행 · 정면 암전 · 측면 3/4 — <b>3장 고정 입력</b>. S2부터는 확정된 S1 결과물을 참조로 추가</td></tr>
+    <tr><td class="k">컬러 앵커</td><td>근사 HEX(<code>#EE4B1E</code>–<code>#F4581F</code>) + 비유(molten-lava orange) + 배제(NOT candy red / NOT amber yellow) <b>3중 기술</b></td></tr>
+    <tr><td class="k">램프 시그니처</td><td>“한쪽당 정확히 2줄, 각 8–10mm, 바깥으로 갈수록 바늘 끝처럼 가늘어짐” — 개수 · 형태 · 두께를 절대값으로 지정</td></tr>
+    <tr><td class="k">화면비</td><td>16:9 전 씬 고정</td></tr>
+  </table>
+</div>
+
+<!-- ===================== 03 공통 블록 ===================== -->
+<div class="page">
+  <h2><span class="num">03</span>공통 프롬프트 블록</h2>
+  <div class="hr"></div>
+  <p>아래 3개 블록은 <b>5개 씬의 모든 이미지 프롬프트 끝에 원문 그대로 이어 붙였다.</b>
+  씬마다 바뀌는 것은 각 씬의 <code>[SCENE]</code>과 <code>[CAMERA]</code> 문단뿐이다.</p>
+
+  <h3>블록 A — 차량 사양 고정</h3>
+<pre>SUBJECT (identical in every frame - do not restyle, do not redesign):
+one single low-slung two-seat mid-engine hyper-GT concept car, the GENESIS MAGMA GT.
+- PROPORTION: extremely low nose almost touching the ground; long dome-shaped hood with a raised
+  central power dome; cab-forward greenhouse pushed toward the front axle; long muscular rear
+  deck; wide haunches over the rear wheels; mid-engine supercar proportions.
+- BODY COLOUR: one single continuous high-gloss automotive clearcoat in vivid MAGMA ORANGE
+  (molten-lava orange, approx #EE4B1E to #F4581F). NOT candy red, NOT amber yellow, NOT metallic
+  copper, NOT matte. Deep wet reflections; one sharp specular thread along the fender crown.
+- FRONT LIGHT SIGNATURE (the single most important brand cue): the GENESIS "TWO LINES" - exactly
+  TWO ultra-thin horizontal LED light blades per side, stacked one above the other with a narrow
+  dark gap between them, each only 8-10 mm tall, running almost the full width of the car and
+  tapering to a needle point at the outer fender edge; cool white with a faint warm core.
+  There are NO other light sources on the front: no round headlamps, no projector pods,
+  no third strip, no fog lamps.
+- FRONT FASCIA: below the light blades, one large blacked-out lower intake filled with dark
+  diamond-lattice mesh; a gloss-black carbon-fibre front splitter skimming the tarmac;
+  one small polished chrome GENESIS winged emblem centred just above the intake.
+- GREENHOUSE: a single seamless wraparound canopy of very dark smoked glass; blacked-out floating
+  roof; occupants never visible.
+- SIDES: clean unbroken door surfaces, no door handles, no visible panel gaps; a deep air intake
+  carved into the flank just behind the door; gloss-black carbon side skirts.
+- WHEELS: satin BRONZE-GOLD forged multi-spoke wheels (many thin machined spokes), 22-inch,
+  ultra-low-profile black performance tyres, gloss-black brake calipers, no wheel logos.
+- SURFACE LANGUAGE: minimal and sculptural. No aggressive slashes, no fake vents, no rear wing,
+  no roof scoop, no racing livery, no numbers, no decals, no text anywhere on the car.</pre>
+
+  <h3>블록 C — 촬영 · 색감 고정</h3>
+<pre>STYLE: photoreal high-end automotive commercial cinematography, shot on ARRI Alexa 35 with
+Panavision anamorphic prime lenses, subtle horizontal lens flare, fine natural filmic grain,
+Kodak 2383 print emulation, deep true blacks with clean shadow detail, warm orange highlights
+against cool neutral shadows, physically accurate raytraced reflections and specular highlights.
+16:9 aspect ratio, 1920x1080, ultra detailed, sharp focus on the vehicle.</pre>
+
+  <h3>블록 D — 변형 차단 (네거티브)</h3>
+<pre>NEGATIVE: round headlights, quad projector headlamps, chrome grille, framed mesh grille,
+any third light line, duplicated light bars, Ferrari or Lamborghini or McLaren or Porsche design
+cues, any other brand badge, four doors, sedan or SUV body, tall ride height, large rear wing,
+roof scoop, racing livery, race numbers, sponsor decals, text or lettering on the bodywork,
+visible door handles, licence plate, red paint, yellow paint, matte paint, two-tone paint,
+chrome wheels, black five-spoke wheels, people or a driver visible through the glass, film crew
+reflections, fisheye distortion, lens dirt, watermark, logo overlay, oversaturated HDR,
+plastic CGI look, extra wheels, deformed proportions, blurry, low resolution.</pre>
+</div>
+
+<!-- ===================== SCENE 1 ===================== -->
+<div class="page">
+  <div class="scene-hd">
+    <div class="scene-no">S1</div>
+    <div class="scene-ti">잠식 — SLEEP<span>起 · 오프닝 · 암전 정면</span></div>
+    <div class="scene-tm">0.0 – 2.0s<br><b>2.0초</b></div>
+  </div>
+
+  <div class="srow">
+    <figure class="sfig">
+      <img src="../01_이미지_소스/1.png" alt="S1 키비주얼">
+      <figcaption><code>1.png</code> — 자체 발광만으로 형태를 규정한 오프닝 프레임</figcaption>
+    </figure>
+    <div class="sinfo">
+      <table>
+        <tr><td class="k">목표 메시지</td><td><b>“가장 조용한 브랜드가, 가장 뜨거운 것을 품고 잠들어 있다.”</b></td></tr>
+        <tr><td class="k">화면 구성</td><td><b>구도</b> 정면 완전 대칭, 로우앵글<br><b>피사체</b> 정지 상태의 Magma GT<br><b>배경</b> 무한 암전 + 젖은 바닥 반사, 오렌지 헤이즈<br><b>텍스트</b> 없음</td></tr>
+        <tr><td class="k">내레이션</td><td>없음 — 서브 드론과 램프 점등음만. 이후 임팩트의 낙차를 만들기 위한 <b>의도적 정적</b></td></tr>
+        <tr><td class="k">사용 도구</td><td><b>이미지</b> Gemini (Nano Banana Pro) — 키비주얼 확정<br><b>비디오</b> Veo 3.1 — 램프 점등 + 초저속 돌리인<br><b>오디오</b> Flow Music — BGM 서브 드론</td></tr>
+        <tr><td class="k">출력 결과</td><td>두 줄 램프와 오렌지 스필만으로 실루엣이 읽히는 브랜드 앵커 프레임 확보</td></tr>
+        <tr><td class="k">결과 파일</td><td><code>1.png</code> → 최종 영상 <code>0.0–2.0s</code></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>입력 프롬프트 — 이미지 <span class="small" style="font-weight:400">(+ 블록 A · C · D 원문)</span></h3>
+<pre>[SCENE] A pitch-black featureless studio void. The GENESIS MAGMA GT sits perfectly still,
+dead centre, photographed head-on from an extremely low camera position 40 cm above a wet,
+polished black floor. The ONLY illumination in the entire frame comes from the car's own
+two-line LED blades, which have just switched on: they throw a soft, low-intensity MAGMA ORANGE
+bloom that licks upward across the carbon front splitter, the lower intake mesh, the crowns of
+both front fenders and the leading edge of the hood dome. About 80% of the bodywork dissolves
+into pure black - only that orange rim-light and one faint specular thread along the top of each
+fender describe the silhouette. A long mirrored orange reflection of the two light blades
+stretches toward the camera across the wet floor. Very faint heat shimmer rises from the lower
+intake. Volumetric haze. Deep empty negative space above and around the car. Absolutely no
+background elements, no set, no horizon, no text, no logo graphics.
+[CAMERA] 50 mm anamorphic, head-on, perfectly symmetrical composition, the car occupying the
+lower-centre third of the frame with generous black headroom, T2.8, deep focus on the front end.</pre>
+
+  <h3>입력 프롬프트 — 영상 (Image-to-Video)</h3>
+<pre>Animate this exact still image for 2 seconds. Nothing in the frame is redesigned.
+0.0-0.4s: the two LED light blades ignite in one fast left-to-right sweep, like a relay firing.
+0.4-1.2s: they settle to a steady glow and pulse once, very subtly, like a slow heartbeat;
+the magma-orange bloom on the bodywork breathes about 15% brighter, then eases back.
+1.2-2.0s: heat shimmer drifts slowly upward from the lower intake.
+CAMERA: an extremely slow 3% dolly-in along the centre axis. Locked-off tripod feel.
+The car does NOT move, wheels do not turn, no people appear, no new light sources appear,
+the background stays absolute black. Cinematic, 30 fps, photoreal.</pre>
+</div>
+
+<!-- ===================== SCENE 2 ===================== -->
+<div class="page">
+  <div class="scene-hd">
+    <div class="scene-no">S2</div>
+    <div class="scene-ti">각성 — PULSE<span>承 · 형태의 최초 공개</span></div>
+    <div class="scene-tm">2.0 – 3.6s<br><b>1.6초</b></div>
+  </div>
+
+  <div class="srow">
+    <figure class="sfig">
+      <img src="../01_이미지_소스/2.jpg" alt="S2 키비주얼">
+      <figcaption><code>2.jpg</code> — 암전을 유지한 채 전장 실루엣과 브론즈 휠을 최초 공개</figcaption>
+    </figure>
+    <div class="sinfo">
+      <table>
+        <tr><td class="k">목표 메시지</td><td><b>“형태가 드러나는 순간, 이미 열이 오르고 있다.”</b></td></tr>
+        <tr><td class="k">화면 구성</td><td><b>구도</b> 운전석 측 로우 프론트 3/4<br><b>피사체</b> 차체 전장 + 브론즈 단조 휠<br><b>배경</b> S1과 동일한 암전 스튜디오 (세계관 연속성)<br><b>텍스트</b> 없음</td></tr>
+        <tr><td class="k">내레이션</td><td>없음 — 저주파 라이저만. S3 임팩트 직전의 긴장 축적 구간</td></tr>
+        <tr><td class="k">사용 도구</td><td><b>이미지</b> Gemini (Nano Banana Pro) — S1 확정본을 참조에 추가 입력<br><b>비디오</b> Veo 3.1 — 라이트 스윕 + 카메라 아크<br><b>오디오</b> Flow Music — BGM 라이저</td></tr>
+        <tr><td class="k">출력 결과</td><td>암전 톤을 유지하면서 디자인 전체 조형과 휠 사양을 처음으로 보여주는 브리지 컷 확보</td></tr>
+        <tr><td class="k">결과 파일</td><td><code>2.jpg</code> → 최종 영상 <code>2.0–3.6s</code></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>입력 프롬프트 — 이미지 <span class="small" style="font-weight:400">(+ 블록 A · C · D 원문)</span></h3>
+<pre>[SCENE] Still inside the same pitch-black studio void as the previous shot, on the same wet
+polished black floor. The camera has moved to a low front three-quarter angle from the driver's
+side, 50 cm off the ground. One single hard, narrow raking key light travels across the car from
+the far side, moving from the nose toward the tail - it peels the MAGMA ORANGE bodywork out of
+the darkness in one continuous sweep, igniting a long liquid specular highlight that runs along
+the front fender crown, over the hood dome, along the clean door shoulder and down into the rear
+haunch. The two front light blades stay lit and flare slightly. The near front wheel - satin
+bronze-gold forged multi-spoke - is caught mid-rotation, the gloss-black brake caliper glinting
+between the spokes. Heat shimmer pours from the lower intake and from the deep flank intake
+behind the door. A thin orange reflection smears along the wet floor. Volumetric haze, hard
+negative space, no background whatsoever, no text, no logo graphics.
+[CAMERA] 40 mm anamorphic, low front three-quarter, T2.0, the nose razor sharp and the rear
+falling into soft focus, strong contrast, deep true blacks.</pre>
+
+  <h3>입력 프롬프트 — 영상 (Image-to-Video)</h3>
+<pre>Animate this exact still image for 1.6 seconds. The vehicle design is never redesigned.
+0.0-1.2s: the hard raking key light travels smoothly from the nose to the tail, revealing the
+magma-orange bodywork panel by panel; a liquid specular highlight races along the fender crown
+and door shoulder in the same direction.
+0.0-1.6s: the near front bronze wheel rotates slowly and then accelerates; heat shimmer from the
+lower intake and the flank intake intensifies.
+1.4-1.6s: the two front light blades flare about 30% brighter and the frame edges bloom faint
+orange, building energy just before the cut.
+CAMERA: a slow 10-degree parallax arc toward the nose. No shake, no zoom.
+The car stays in place and does not drive away. Background stays absolute black.
+Cinematic, 30 fps, photoreal.</pre>
+</div>
+
+<!-- ===================== SCENE 3 ===================== -->
+<div class="page">
+  <div class="scene-hd">
+    <div class="scene-no">S3</div>
+    <div class="scene-ti">점화 — IGNITION<span>轉 · 하드 컷 · 대낮 서킷</span></div>
+    <div class="scene-tm">3.6 – 5.3s<br><b>1.7초</b></div>
+  </div>
+
+  <div class="srow">
+    <figure class="sfig">
+      <img src="../01_이미지_소스/3.jpg" alt="S3 키비주얼">
+      <figcaption><code>3.jpg</code> — 암전에서 대낮으로 뒤집는 영상의 유일한 임팩트 지점</figcaption>
+    </figure>
+    <div class="sinfo">
+      <table>
+        <tr><td class="k">목표 메시지</td><td><b>“억눌려 있던 것이 한 번에 해방된다.”</b></td></tr>
+        <tr><td class="k">화면 구성</td><td><b>구도</b> 저각 정면 트래킹, 렌즈를 향해 돌진<br><b>피사체</b> 전속 가속 중인 Magma GT<br><b>배경</b> 산악 서킷 · 역광 골든아워 · 노면 모션블러 · 리어 타이어 스모크<br><b>텍스트</b> 없음</td></tr>
+        <tr><td class="k">내레이션</td><td>없음 — 타악 임팩트와 런치 사운드가 하드 컷과 정렬되어 전환을 대신한다</td></tr>
+        <tr><td class="k">사용 도구</td><td><b>이미지</b> Gemini (Nano Banana Pro) — 환경 기술을 레퍼런스 사진 배경과 일치시킴<br><b>비디오</b> Veo 3.1 — 렌즈 방향 돌진<br><b>오디오</b> Flow Music — BGM 임팩트 + 드라이빙 리듬</td></tr>
+        <tr><td class="k">출력 결과</td><td>정지에서 폭발로 뒤집는 전환 컷 확보. 낙차 자체가 성능 메시지를 대신한다</td></tr>
+        <tr><td class="k">결과 파일</td><td><code>3.jpg</code> → 최종 영상 <code>3.6–5.3s</code></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>입력 프롬프트 — 이미지 <span class="small" style="font-weight:400">(+ 블록 A · C · D 원문)</span></h3>
+<pre>[SCENE] HARD CUT to blazing late-afternoon daylight. The GENESIS MAGMA GT is exploding out of a
+corner directly toward the camera on a wide, sun-bleached mountain race circuit - exactly the
+environment of the reference photograph: broad grey asphalt with a white outer line and a faint
+red-and-white kerb, dry pale-gold grass on the verge, and a huge dark-green forested mountain
+ridge rising behind, atmospherically compressed and thrown out of focus. A low golden sun rakes
+in from camera-right, setting the MAGMA ORANGE paint on fire and throwing one hard, long shadow
+to the left across the tarmac. The two front light blades burn bright even in daylight. The
+carbon front splitter is millimetres from the asphalt; the bronze forged wheels are motion-blurred
+into discs; a faint wisp of tyre smoke and a rippling heat-haze wake trail behind the rear
+haunches. The road surface streaks with speed blur while the car itself stays razor sharp.
+No text, no signage, no advertising boards, no spectators, no other vehicles, no logo graphics.
+[CAMERA] ground-level 35 mm anamorphic tracking shot, lens only 25 cm above the asphalt, the car
+filling the centre of the frame and rushing toward the lens, one horizontal lens flare across the
+top of the frame, 1/60 shutter motion blur, T4.</pre>
+
+  <h3>입력 프롬프트 — 영상 (Image-to-Video)</h3>
+<pre>Animate this exact still image for 1.7 seconds. The vehicle design is never redesigned.
+0.0-1.3s: the car charges hard toward the camera at very high speed, growing rapidly in frame;
+the asphalt, the white line and the kerb streak past with heavy motion blur; the bronze wheels
+spin into blurred discs; the heat-haze wake behind the car boils.
+1.3-1.7s: the car reaches the lens and the camera whip-pans to the left to follow it past,
+the frame smearing into horizontal motion blur; a warm horizontal lens flare sweeps across.
+Keep the same golden late-afternoon light, the same mountain ridge, the same circuit surface.
+No cut to another location, no people, no other cars, no signage, no text.
+Cinematic, 30 fps, photoreal, heavy speed sensation.</pre>
+</div>
+
+<!-- ===================== SCENE 4 ===================== -->
+<div class="page">
+  <div class="scene-hd">
+    <div class="scene-no">S4</div>
+    <div class="scene-ti">지배 — MASTERY<span>結① · 코너링 → 터널 진입</span></div>
+    <div class="scene-tm">5.3 – 6.8s<br><b>1.5초</b></div>
+  </div>
+
+  <div class="srow">
+    <figure class="sfig">
+      <img src="../01_이미지_소스/4.jpg" alt="S4 키비주얼">
+      <figcaption><code>4.jpg</code> — 터널 진입으로 화면을 다시 어둠에 넘기는 브리지 컷</figcaption>
+    </figure>
+    <div class="sinfo">
+      <table>
+        <tr><td class="k">목표 메시지</td><td><b>“속도가 아니라 완벽한 통제. 그리고 다시 어둠으로.”</b></td></tr>
+        <tr><td class="k">화면 구성</td><td><b>구도</b> 하이앵글 측후방 트래킹<br><b>피사체</b> 코너를 탈출해 터널로 향하는 Magma GT<br><b>배경</b> 산악 서킷 · 긴 그림자 · 우측에 콘크리트 터널 입구<br><b>텍스트</b> 없음</td></tr>
+        <tr><td class="k">내레이션</td><td>없음 — 터널 진입 순간 사운드가 압축되었다가 급격히 소멸. 이 오디오 절벽이 S5의 정적을 만든다</td></tr>
+        <tr><td class="k">사용 도구</td><td><b>이미지</b> Gemini (Nano Banana Pro) — S3와 동일 광원 조건 명시로 연속성 확보<br><b>비디오</b> Veo 3.1 — 코너 통과 후 터널 진입, 종료 프레임을 암전으로<br><b>오디오</b> Flow Music — BGM 드라이빙 유지</td></tr>
+        <tr><td class="k">출력 결과</td><td>디자인 전체 조형을 보여주면서 자연스럽게 오프닝의 어둠으로 회귀시키는 연결 컷 확보</td></tr>
+        <tr><td class="k">결과 파일</td><td><code>4.jpg</code> → 최종 영상 <code>5.3–6.8s</code></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>입력 프롬프트 — 이미지 <span class="small" style="font-weight:400">(+ 블록 A · C · D 원문)</span></h3>
+<pre>[SCENE] The same mountain circuit seconds later, in the same golden late-afternoon light, seen
+from a low aerial position about 4 metres above and slightly behind the car. The GENESIS MAGMA GT
+sweeps through a long left-hand curve, its body completely flat with no roll, the outside bronze
+wheels visibly loaded, the whole orange form reading as one unbroken sculpture against the grey
+asphalt. The low sun comes from behind camera-left, throwing a long stretched shadow across the
+track and setting a burning highlight along the entire top surface of the car. Heat shimmer boils
+off the rear deck. Ahead, at the end of the straight on the right-hand side of the frame, the
+black mouth of a plain concrete tunnel waits, and the car is already diving into it - the darkness
+has swallowed the front half of the body and only the two front light blades and the orange glow
+of the rear bodywork still burn inside that shadow. The right-hand third of the frame is already
+pure black. No text, no signage, no advertising boards, no spectators.
+[CAMERA] low aerial crane tracking shot descending and pushing forward with the car, 50 mm
+anamorphic, subtle roll, deep focus, 1/60 shutter motion blur on the road surface.</pre>
+
+  <h3>입력 프롬프트 — 영상 (Image-to-Video)</h3>
+<pre>Animate this exact still image for 1.5 seconds. The vehicle design is never redesigned.
+0.0-0.9s: the car sweeps cleanly through the long left-hand curve, perfectly flat and composed,
+then accelerates down the straight toward the tunnel mouth; its long shadow rakes across the
+asphalt; the road streaks with motion blur.
+0.9-1.5s: the car dives into the tunnel and the camera follows it inside. Darkness floods the
+frame from right to left and swallows everything. By the final frame the image is almost entirely
+black, with only two thin horizontal orange-white light lines remaining.
+CAMERA: low aerial crane tracking that descends and pushes forward with the car, subtle roll.
+The final frame must end in near-total blackness. No relighting inside the tunnel, no people,
+no text. Cinematic, 30 fps, photoreal.</pre>
+</div>
+
+<!-- ===================== SCENE 5 ===================== -->
+<div class="page">
+  <div class="scene-hd">
+    <div class="scene-no">S5</div>
+    <div class="scene-ti">각인 — AWAKEN<span>結② · 클로징 · 브랜드 락업</span></div>
+    <div class="scene-tm">6.8 – 9.8s<br><b>3.0초</b></div>
+  </div>
+
+  <div class="srow">
+    <figure class="sfig">
+      <img src="../01_이미지_소스/5.jpg" alt="S5 키비주얼">
+      <figcaption><code>5.jpg</code> — S1과 동일 구도로 회귀. 하단 여백에 워드마크를 합성</figcaption>
+    </figure>
+    <div class="sinfo">
+      <table>
+        <tr><td class="k">목표 메시지</td><td><b>“다시 고요해졌지만, 이 차는 이제 열을 머금고 있다. 그 이름이 MAGMA다.”</b></td></tr>
+        <tr><td class="k">화면 구성</td><td><b>구도</b> S1과 동일한 정면 대칭 로우앵글<br><b>피사체</b> 정지 상태의 Magma GT<br><b>배경</b> 무한 암전 + 젖은 바닥 반사<br><b>텍스트</b> <b>있음</b> — 워드마크 + 슬로건 (편집 단계 합성)</td></tr>
+        <tr class="hl"><td class="k">내레이션<br>· 화면 카피</td><td><b>VO ①</b> “GENESIS MAGMA”<br><b>VO ②</b> “AWAKEN THE SILENCE”<br>
+          화면 카피 — <b>GENESIS MAGMA</b> / <b>AWAKEN THE SILENCE · 고요를 깨우다</b></td></tr>
+        <tr><td class="k">사용 도구</td><td><b>이미지</b> Gemini (Nano Banana Pro) — S1을 참조로 재입력해 수미상관 구도 일치<br><b>비디오</b> Veo 3.1 — 초저속 돌리아웃 + 열기 감쇠<br><b>오디오</b> ElevenLabs Multilingual v2 (VO 2컷) / Flow Music (BGM 스웰 후 소멸)<br><b>편집</b> CapCut — 워드마크 · 슬로건 타이포 합성</td></tr>
+        <tr><td class="k">출력 결과</td><td>오프닝과 대칭을 이루며 브랜드명 · 슬로건을 각인시키는 클로징 락업 프레임 확보</td></tr>
+        <tr><td class="k">결과 파일</td><td><code>5.jpg</code> / <code>GENESIS MAGMA.mp3</code> / <code>AWAKEN THE SILENCE.mp3</code> → 최종 영상 <code>6.8–9.8s</code></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>입력 프롬프트 — 이미지 <span class="small" style="font-weight:400">(+ 블록 A · C · D 원문)</span></h3>
+<pre>[SCENE] Absolute blackness again - the mirror image of the opening shot. The GENESIS MAGMA GT
+sits motionless, dead centre, head-on, in the same featureless void on the same wet polished
+black floor, photographed from the same extremely low camera height of 40 cm. The two-line LED
+blades burn steady and slightly brighter than in the opening frame. The MAGMA ORANGE bloom across
+the carbon front splitter, the lower intake, the fender crowns and the hood dome is warmer and
+fuller than before, as if the bodywork is still radiating heat from the run. The small polished
+chrome GENESIS winged emblem catches one clean specular glint. A long mirrored orange reflection
+reaches toward the camera across the wet floor.
+IMPORTANT: leave a large, completely empty, pure black area BELOW the car - deliberate negative
+space reserved for a wordmark to be composited later. Generate absolutely no text, no lettering,
+no typography, no logo graphics in the image itself.
+[CAMERA] 50 mm anamorphic, head-on, perfectly symmetrical, framed slightly wider than the opening
+shot so the car sits smaller in frame with more surrounding darkness, T2.8.</pre>
+
+  <h3>입력 프롬프트 — 영상 (Image-to-Video)</h3>
+<pre>Animate this exact still image for 3 seconds. Nothing in the frame is redesigned.
+0.0-3.0s: heat shimmer drifts slowly and continuously upward from the lower intake; the two LED
+light blades hold steady and pulse once, very slowly and very subtly, around the 1.5 second mark;
+the magma-orange bloom on the bodywork cools by about 10% over the three seconds and settles.
+CAMERA: an extremely slow 2% dolly-out along the centre axis, so the surrounding darkness grows.
+The car does NOT move, wheels do not turn, no people appear, no new light sources appear,
+no text or lettering ever appears. The empty black area below the car must stay empty.
+Locked-off tripod feel, no shake. Cinematic, 30 fps, photoreal.</pre>
+</div>
+
+<!-- ===================== 04 개선 로그 ===================== -->
+<div class="page">
+  <h2><span class="num">04</span>프롬프트 개선 로그 (수정 전 / 후)</h2>
+  <div class="hr"></div>
+
+  <h3>S1 — 브랜드 시그니처가 일반 슈퍼카로 붕괴</h3>
+  <table>
+    <tr><td class="k" style="width:24mm">수정 전</td><td><code>genesis magma supercar in the dark with its headlights on, cinematic, 8k</code></td></tr>
+    <tr><td class="k">발생한 문제</td><td>① <b>둥근 4등 헤드램프</b>가 생성되어 제네시스 ‘두 줄’ 시그니처가 소실<br>
+      ② 없어야 할 <b>크롬 그릴 프레임</b>이 추가됨<br>
+      ③ 차체 전체에 조명이 균등하게 깔려 “어둠 속”이라는 콘셉트 자체가 무너짐<br>
+      ④ 페라리 · 맥라렌 계열의 일반적 슈퍼카 조형으로 회귀</td></tr>
+    <tr class="hl"><td class="k">수정 내용<br>(무엇을 · 왜)</td><td>
+      <b>1) 광원 규정을 절대 조건으로 격상</b> — “The ONLY illumination in the entire frame comes from the car's own two-line LED blades”.
+      <i>모델이 ‘시네마틱’을 조명 추가로 해석했기 때문에, 광원 개수 자체를 못 박아야 암전이 유지된다.</i><br>
+      <b>2) 램프를 수치로 기술</b> — “exactly TWO ultra-thin horizontal LED light blades per side, each only 8-10 mm tall, tapering to a needle point”.
+      <i>‘두 줄 헤드라이트’ 같은 상대적 표현은 모델이 학습한 일반 슈퍼카 사전값에 밀린다. 개수 · 형태 · 두께를 절대값으로 지정해야 우선순위가 뒤집힌다.</i><br>
+      <b>3) 금지 조항을 명시</b> — “no round headlamps, no projector pods, no third strip” + 네거티브 블록에
+      <code>round headlights / chrome grille / Ferrari or McLaren design cues</code> 추가<br>
+      <b>4) 노출 지시를 정량화</b> — “About 80% of the bodywork dissolves into pure black”.
+      <i>어둠의 정도를 비율로 주면 결과 편차가 크게 줄어든다.</i><br>
+      <b>5) 참조 이미지 3장 고정 입력</b> — 텍스트 단독 기술을 포기하고 다중 참조 방식으로 전환</td></tr>
+    <tr><td class="k">결과 변화</td><td>두 줄 램프 시그니처가 안정적으로 재현되고 크롬 그릴 · 둥근 램프 오생성이 사라졌다.
+      차체 노출이 통제되어 “빛이 닿은 곳만 형태가 읽히는” 의도한 실루엣을 확보했다.
+      <b>이 프롬프트 구조가 그대로 블록 A · D의 원형이 되어 나머지 4개 씬에 재사용됐다.</b></td></tr>
+  </table>
+</div>
+
+<!-- ===================== 05 최종 영상 ===================== -->
+<div class="page">
+  <h2><span class="num">05</span>최종 영상 파일 정보</h2>
+  <div class="hr"></div>
+
+  <table>
+    <tr><td class="k" style="width:32mm">파일명</td><td><code>GM_AwakenTheSilence_16x9_1080p30_v01.mp4</code></td></tr>
+    <tr class="hl"><td class="k">길이</td><td><b>9.8초</b> — 과제 요건 «10초 이내» 충족</td></tr>
+    <tr><td class="k">해상도</td><td><b>1920 × 1080</b> (16:9)</td></tr>
+    <tr><td class="k">프레임레이트</td><td>약 60fps</td></tr>
+    <tr><td class="k">비디오 코덱</td><td><b>H.264</b> · 약 15,400 kbps</td></tr>
+    <tr><td class="k">오디오 코덱</td><td><b>AAC</b> · 128 kbps</td></tr>
+    <tr><td class="k">파일 크기</td><td>18.4 MB</td></tr>
+    <tr><td class="k">세로 비율 버전</td><td><code>GM_AwakenTheSilence_9x16_720x1280_v01.mp4</code> — 숏폼 플랫폼용 9:16 리프레임<br>
+      720 × 1280 / 24fps / H.264 · AAC / 2.6 MB / 동일 9.8초</td></tr>
+  </table>
+
+  <h3>구성 소스</h3>
+  <table>
+    <tr><th style="width:24mm">구분</th><th style="width:44mm">파일</th><th>비고</th></tr>
+    <tr><td>이미지 5</td><td><code>1.png</code> · <code>2.jpg</code> · <code>3.jpg</code><br><code>4.jpg</code> · <code>5.jpg</code></td>
+      <td>Gemini (Nano Banana Pro) 생성 → Veo 3.1 영상 변환의 시작 프레임</td></tr>
+    <tr><td>내레이션 2</td><td><code>GENESIS MAGMA.mp3</code><br><code>AWAKEN THE SILENCE.mp3</code></td>
+      <td>ElevenLabs Multilingual v2 생성. S5 클로징 구간에 배치</td></tr>
+    <tr><td>배경음악 1</td><td>—</td><td>Google Flow Music (Lyria 3 Pro) 생성. 편집 단계에서 직접 배치</td></tr>
+  </table>
+
+  <h3>제작 시 적용한 제약</h3>
+  <table>
+    <tr><td class="k" style="width:30mm">소스 · 저작권</td><td>직접 촬영 영상과 유료 스톡 소스를 일절 사용하지 않았다.
+      <b>모든 시각 · 청각 소스가 생성형 AI 결과물</b>이며, 인물이 등장하지 않도록 전 씬 프롬프트에 명시 배제했다.</td></tr>
+    <tr><td class="k">편집 도구 범위</td><td>CapCut은 <b>컷 편집 · 자막 · 오디오 레벨 조정 · 인코딩</b>에만 사용했다.
+      새로운 비주얼이나 오디오를 편집 툴에서 만들지 않았다.</td></tr>
+    <tr><td class="k">크레딧 전략</td><td>영상 변환은 크레딧 소모가 크므로 <b>이미지 5장을 모두 확정한 뒤에 영상 변환에 진입</b>했다.
+      또한 통상 6~8컷으로 구성할 10초 광고를 <b>5컷으로 압축</b>해 메시지 밀도를 높이고 생성 횟수를 줄였다.</td></tr>
+  </table>
+
+  <p class="small" style="margin-top:6mm; border-top:1px solid var(--line); padding-top:3mm">
+  본 문서는 교육 과정(B1-2 GenAI 기초 2) 학습 목적의 기획 산출물이다.
+  제네시스 및 Magma는 현대자동차그룹의 상표이며, 본 기획은 브랜드와의 공식 관계나 승인을 나타내지 않는다.
+  </p>
+</div>
+
+</body>
+</html>
